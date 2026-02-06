@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=none">
+    <title>Alice in Borderland | The Game Is On</title>
+    <meta name="description"
+        content="Enter the Borderland. A fully animated cinematic tribute website for Netflix's Alice in Borderland featuring season-wise characters, deadly games, complete story breakdown, and trailers with modern UI.">
+    <meta name="keywords"
+        content="Alice in Borderland, Alice in Borderland Tribute, Alice in Borderland Characters, Alice in Borderland Games, Alice in Borderland Story, Netflix Alice in Borderland">
+    <meta name="author" content="Akanksha Yadav">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Alice in Borderland | The Game Is On">
+    <meta property="og:description"
+        content="Explore the Borderland through a cinematic animated tribute website. Characters, games, story, and trailers from all seasons of Alice in Borderland.">
+    <meta property="og:image" content="/assests/preview.png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="720">
+    <meta property="og:url" content="https://alice-in-borderland.netlify.app/ ">
+    <meta property="og:site_name" content="Alice in Borderland">
+    <link rel="icon" href="/assests/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="particles-js">
+    <audio autoplay loop playsinline>
+      <source src="../assests/music/ga.mp3" type="audio/mpeg">
+    </audio>
+    <header>
+        <nav class="navbar">
+            <img src="/assests/aib.png" alt="Logo">
+
+            <input type="checkbox" id="menu-toggle" />
+
+            <label for="menu-toggle" class="hamburger">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
+                    <path fill="currentColor"
+                        d="M19 12.75H5a.75.75 0 0 1 0-1.5h14a.75.75 0 0 1 0 1.5m0-4.5H5a.75.75 0 0 1 0-1.5h14a.75.75 0 0 1 0 1.5m0 9H5a.75.75 0 0 1 0-1.5h14a.75.75 0 0 1 0 1.5" />
+                </svg>
+            </label>
+
+            <ul>
+                <li><a href="/home/index.html">HOMES</a></li>
+                <li><a href="/game/index.html">GAMES</a></li>
+                <li><a href="/character/index.html">CHARACTERS</a></li>
+                <li><a href="/story/index.html">STORY</a></li>
+                <li><a href="/trailer/index.html">TRAILER</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="main-header">
+            <h1 class="glitch-text" data-text="THE ARENA">THE ARENA</h1>
+            <p class="tagline">Choose your game. Seal your fate.</p>
+        </section>
+
+        <section class="season-section" id="season-1">
+
+            <h2 class="season-title">SEASON 1</h2>
+
+            <div class="cards-grid">
+                <!-- Game Card 1 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">THREE OF CLUBS - DEAD OR ALIVE</h3>
+                        <span class="card-icon">&clubs;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests//games/s1ep1.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Pick the right door within the time limit. One leads to life, the other
+                                to death.</p>
+                            <span class="difficulty"><span class="heart-icon">&clubs;</span> DIFFICULTY: 3</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 2 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">FIVE OF SPADES - TAG</h3>
+                        <span class="card-icon">&spades;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s1ep2.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Escape from the taggers in an apartment complex. Find the safe room to
+                                clear.</p>
+                            <span class="difficulty"><span class="heart-icon">&spades;</span> DIFFICULTY: 5</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 3 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">SEVEN OF HEARTS - HIDE AND SEEK</h3>
+                        <span class="card-icon">&hearts;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s1ep3.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">One wolf, three sheep. Only the wolf survives. Who will you sacrifice?
+                            </p>
+                            <span class="difficulty"><span class="heart-icon">&hearts;</span> DIFFICULTY: 7</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 4 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">THREE OF CLUBS - DISTANCE</h3>
+                        <span class="card-icon">&clubs;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s1ep4.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Run to the goal. Endurance is key.</p>
+                            <span class="difficulty"><span class="heart-icon">&clubs;</span> DIFFICULTY: 4</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 5 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">TEN OF HEARTS - Light Bulb</h3>
+                        <span class="card-icon">&hearts;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s1ep5.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Determine which switch turns on the light.</p>
+                            <span class="difficulty"><span class="heart-icon">&hearts;</span> DIFFICULTY: 4</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 6 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">TEN OF HEARTS - HIDE & SEEK</h3>
+                        <span class="card-icon">&hearts;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s1ep6.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Avoid detection by drones.</p>
+                            <span class="difficulty"><span class="heart-icon">&hearts;</span> DIFFICULTY: 6</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 7 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">TEN OF HEARTS - WITCH HUNT</h3>
+                        <span class="card-icon">&hearts;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s1ep7.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Find the witch among the residents of the Beach and burn them.</p>
+                            <span class="difficulty"><span class="heart-icon">&hearts;</span> DIFFICULTY: 10</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Season 2 Section -->
+        <section class="season-section" id="season-2">
+
+            <h2 class="season-title">SEASON 2</h2>
+
+            <div class="cards-grid">
+                <!-- Game Card 1 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">KING OF SPADES - SURVIVAL</h3>
+                        <span class="card-icon">&spades;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s2ep1.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">The arena is the entire city. Run, hide, or fight against the ultimate
+                                soldier.</p>
+                            <span class="difficulty"><span class="heart-icon">&spades;</span> DIFFICULTY: KING</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 2 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">JACK OF HEARTS - SOLITARY</h3>
+                        <span class="card-icon">&hearts;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s2ep2.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Trust no one. Identify the suit on the back of your neck to survive.
+                            </p>
+                            <span class="difficulty"><span class="heart-icon">&hearts;</span> DIFFICULTY: JACK</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 3 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">QUEEN OF CLUBS - TARGET</h3>
+                        <span class="card-icon">&clubs;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s2ep3.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">A team battle for points. Touch bases, items, and opponents to gain
+                                score.</p>
+                            <span class="difficulty"><span class="heart-icon">&clubs;</span> DIFFICULTY: QUEEN</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 4 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">KING OF DIAMONDS - BALANCE</h3>
+                        <span class="card-icon">&diams;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s2ep5.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">A game of logic and math. Predict the average number chosen by others.
+                            </p>
+                            <span class="difficulty"><span class="heart-icon">&diams;</span> DIFFICULTY: KING</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 5 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">QUEEN OF SPADES - CHECKMATE</h3>
+                        <span class="card-icon">&spades;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s2ep4.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Checkmate. Physical capture game.</p>
+                            <span class="difficulty"><span class="heart-icon">&spades;</span> DIFFICULTY: QUEEN</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 6 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">JACK OF CLUBS - BAGWORM</h3>
+                        <span class="card-icon">&clubs;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s2ep6.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Climbing rope challenge.</p>
+                            <span class="difficulty"><span class="heart-icon">&clubs;</span> DIFFICULTY: JACK</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 7 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">KING OF CLUBS - OSMOSIS</h3>
+                        <span class="card-icon">&clubs;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s2ep7.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">A game of logic and math. Predict the average number chosen by others.
+                            </p>
+                            <span class="difficulty"><span class="heart-icon">&clubs;</span> DIFFICULTY: KING</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 8 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">QUEEN OF HEARTS - CROCUET</h3>
+                        <span class="card-icon">&hearts;</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s2ep8.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Croquet. 3 sets.</p>
+                            <span class="difficulty"><span class="heart-icon">&hearts;</span> DIFFICULTY: QUEEN</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Season 3 Section -->
+        <section class="season-section" id="season-3">
+            <h2 class="season-title">SEASON 3</h2>
+            <div class="cards-grid">
+                <!-- Game Card 1 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">THE JOKER - SACRED FORTUNES</h3>
+                        <img class="joker" src="/assests/story/joker.png" alt="joker">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s3ep1.png" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Players have to draw ten fortune slips and decipher the messages.</p>
+                            <span class="difficulty"><img class="joker2" src="/assests/story/joker.png"
+                                    alt="joker">DIFFICULTY: 8</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 2 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">THE JOKER -ZOMBIE HUNT</h3>
+                        <img class="joker" src="/assests/story/joker.png" alt="joker">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s3ep2.webp" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Players have to participate in minor card games and win either against
+                                zombies or as zombies.</p>
+                            <span class="difficulty"><img class="joker2" src="/assests/story/joker.png" alt="joker">
+                                DIFFICULTY: 3</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 3 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">THE JOKER - RHYTHM</h3>
+                        <img class="joker" src="/assests/story/joker.png" alt="joker">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s3ep3.webp" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Players have to dodge the lasers and escape the arena.</p>
+                            <span class="difficulty"><img class="joker2" src="/assests/story/joker.png" alt="joker">
+                                DIFFICULTY: 4</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 4 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">THE JOKER - RUNAWAY TRAIN</h3>
+                        <img class="joker" src="/assests/story/joker.png" alt="joker">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s3ep4.webp" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Players have to go through eight carriages and stop the train.</p>
+                            <span class="difficulty"><img class="joker2" src="/assests/story/joker.png" alt="joker">
+                                DIFFICULTY: 8</span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Game Card 3 -->
+                <article class="game-card">
+                    <div class="card-header">
+                        <h3 class="game-title">THE JOKER - KICK THE CAN</h3>
+                        <img class="joker" src="/assests/story/joker.png" alt="joker">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-image">
+                            <img src="/assests/games/s3ep5.webp" alt="Game Scene">
+                        </div>
+                        <div class="card-content">
+                            <p class="game-desc">Players kick a can and return it to advance to the Joker Tournament
+                                final.</p>
+                            <span class="difficulty">
+                                <img class="joker2" src="/assests/story/joker.png" alt="joker">
+                                DIFFICULTY: 9
+                            </span>
+                            <a href="#game-start-modal" class="enter-btn">ENTER GAME</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Game Start Modal -->
+        <div id="game-start-modal" class="modal-overlay">
+            <div class="modal-content">
+                <a href="#" class="close-modal">&times;</a>
+                <div class="modal-body">
+                    <h2 class="modal-title">GAME START</h2>
+                    <div class="loader-container">
+                        <div class="loader-ring"></div>
+                        <div class="loader-ring"></div>
+                        <div class="loader-ring"></div>
+                    </div>
+                    <p class="modal-text">REGISTRATION COMPLETE</p>
+                    <p class="modal-subtext">PLEASE PROCEED TO THE VENUE</p>
+                    <div class="phone-ui-bar"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <img src="/assests/aib.png" alt="">
+                </div>
+                <p class="footer-description">
+                    A tribute website dedicated to the thrilling Netflix series Alice in Borderland.
+                    This is a fan-made project celebrating the show's incredible storytelling.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="/home/index.html">Home</a></li>
+                    <li><a href="/game/index.html">Games</a></li>
+                    <li><a href="/character/index.html">Characters</a></li>
+                    <li><a href="/story/index.html">Story</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Seasons</h4>
+                <ul>
+                    <li><a href="/trailer/index.html">Season 1</a></li>
+                    <li><a href="/trailer/index.html">Season 2</a></li>
+                    <li><a href="/trailer/index.html">Season 3</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Game Types</h4>
+                <ul>
+                    <li><a href="/game/index.html">&hearts; Hearts - Psychology</a></li>
+                    <li><a href="/game/index.html">&spades; Spades - Strength</a></li>
+                    <li><a href="/game/index.html">&diams; Diamonds - Intelligence</a></li>
+                    <li><a href="/game/index.html">&clubs; Clubs - Teamwork</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Alice in Borderland Tribute. "Akanksha Yadav" made project. Not affiliated with Netflix or the
+                original creators.</p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 50, density: { enable: true, value_area: 800 } },
+                color: { value: ['#740001', '#2a623d', '#0e1a40', '#ecb939'] },
+                shape: { type: 'circle' },
+                opacity: {
+                    value: 0.7,
+                    random: true,
+                    anim: { enable: true, speed: 1, opacity_min: 0.1, sync: false }
+                },
+                size: {
+                    value: 20,
+                    random: true,
+                    anim: { enable: true, speed: 2, size_min: 0.1, sync: false }
+                },
+                line_linked: { enable: false },
+                move: {
+                    enable: true,
+                    speed: 1.5,
+                    direction: 'top',
+                    random: true,
+                    straight: false,
+                    out_mode: 'out',
+                    bounce: false
+                }
+            },
+            interactivity: {
+                detect_on: 'window',
+                events: {
+                    onhover: { enable: true, mode: 'repulse' },
+                    onclick: { enable: false },
+                    resize: true
+                },
+                modes: {
+                    repulse: {
+                        distance: 100,  /* INCREASED REPULSE RADIUS */
+                        duration: 0.4
+                    }
+                }
+            },
+            retina_detect: true
+        });
+    </script>
+</body>
+
+</html>

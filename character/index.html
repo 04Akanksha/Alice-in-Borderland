@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=none">
+    <title>Alice in Borderland | The Game Is On</title>
+    <meta name="description"
+        content="Enter the Borderland. A fully animated cinematic tribute website for Netflix's Alice in Borderland featuring season-wise characters, deadly games, complete story breakdown, and trailers with modern UI.">
+    <meta name="keywords"
+        content="Alice in Borderland, Alice in Borderland Tribute, Alice in Borderland Characters, Alice in Borderland Games, Alice in Borderland Story, Netflix Alice in Borderland">
+    <meta name="author" content="Akanksha Yadav">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Alice in Borderland | The Game Is On">
+    <meta property="og:description"
+        content="Explore the Borderland through a cinematic animated tribute website. Characters, games, story, and trailers from all seasons of Alice in Borderland.">
+    <meta property="og:image" content="/assests/preview.png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="720">
+    <meta property="og:url" content="https://alice-in-borderland.netlify.app/ ">
+    <meta property="og:site_name" content="Alice in Borderland">
+    <link rel="icon" href="/assests/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <audio autoplay loop playsinline>
+      <source src="../assests/music/cha.mp3" type="audio/mpeg">
+    </audio>
+    <main>
+        <header>
+            <nav class="navbar">
+                <img src="/assests/aib.png" alt="Logo">
+
+                <input type="checkbox" id="menu-toggle" />
+
+                <label for="menu-toggle" class="hamburger">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
+                        <path fill="currentColor"
+                            d="M19 12.75H5a.75.75 0 0 1 0-1.5h14a.75.75 0 0 1 0 1.5m0-4.5H5a.75.75 0 0 1 0-1.5h14a.75.75 0 0 1 0 1.5m0 9H5a.75.75 0 0 1 0-1.5h14a.75.75 0 0 1 0 1.5" />
+                    </svg>
+                </label>
+
+                <ul>
+                    <li><a href="/home/index.html">HOMES</a></li>
+                    <li><a href="/game/index.html">GAMES</a></li>
+                    <li><a href="/character/index.html">CHARACTERS</a></li>
+                    <li><a href="/story/index.html">STORY</a></li>
+                    <li><a href="/trailer/index.html">TRAILER</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="borderland-bg"></div>
+        <div class="suits-bg">&hearts; &spades; &diams; &clubs;</div>
+
+        <section class="hero">
+            <h1>BORDERLAND</h1>
+            <span>Welcome to meet the Players</span>
+        </section>
+
+        <section class="container">
+
+            <div class="players">
+                <div class="section-title">
+                    <h2>
+                        <svg width="50" height="50" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <radialGradient id="redBallGradient" cx="35%" cy="30%" r="70%" fx="35%" fy="30%">
+                                    <stop offset="0%" style="stop-color:#ff5f7e; stop-opacity:1" />
+                                    <stop offset="70%" style="stop-color:#e60000; stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#8b0000; stop-opacity:1" />
+                                </radialGradient>
+
+                                <filter id="redGlowShadow" x="-50%" y="-50%" width="200%" height="200%">
+                                    <feDropShadow dx="0" dy="12" stdDeviation="8" flood-color="#b30000"
+                                        flood-opacity="0.6" />
+                                </filter>
+                            </defs>
+
+                            <circle cx="100" cy="100" r="70" fill="url(#redBallGradient)"
+                                filter="url(#redGlowShadow)" />
+                        </svg>
+                        Players
+                    </h2>
+                </div>
+                <div class="char-grid">
+                    <div class="card">
+                        <img src="/assests/player/Arisu.webp" alt="Ryohei Arisu">
+                        <span class="actor-name">Kento Yamazaki</span>
+                        <span class="char-name">Ryohei Arisu</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/USAGI.jpg" alt="Yuzuha Usagi">
+                        <span class="actor-name">Tao Tsuchiya</span>
+                        <span class="char-name">Yuzuha Usagi</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Chishiya.jpg" alt="Chishiya">
+                        <span class="actor-name">Nijirō Murakami</span>
+                        <span class="char-name">Chishiya</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Kuina.webp" alt="Kuina">
+                        <span class="actor-name">Aya Asahina</span>
+                        <span class="char-name">Kuina</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Rizuna An.jpg" alt="Ann">
+                        <span class="actor-name">Ayaka Miyoshi</span>
+                        <span class="char-name">Rizuna An</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Niragi.jpg" alt="Niragi">
+                        <span class="actor-name">Dori Sakurada</span>
+                        <span class="char-name">Niragi</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Karube.jpg" alt="Karube">
+                        <span class="actor-name">Keita Machida</span>
+                        <span class="char-name">Karube</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Aguni.webp" alt="Aguni">
+                        <span class="actor-name">Sho Aoyagi</span>
+                        <span class="char-name">Aguni</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Yūki Morinaga.jpg" alt="Chota">
+                        <span class="actor-name">Yūki Morinaga</span>
+                        <span class="char-name">Chota</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Tatta.jpg" alt="Tatta">
+                        <span class="actor-name">Yutaro Watanabe</span>
+                        <span class="char-name">Tatta</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/AKane Heiya.jpg" alt="Heiya">
+                        <span class="actor-name">Yuri Tsunematsu</span>
+                        <span class="char-name">Heiya</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Shibuki.jpg" alt="Shibuki">
+                        <span class="actor-name">Ayame Misaki</span>
+                        <span class="char-name">Shibuki</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Rei Morikage.jpg" alt="Rei Morikage">
+                        <span class="actor-name">Tina Tamashiro</span>
+                        <span class="char-name">Rei Morikage</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Nozomi.jpg" alt="Nozomi">
+                        <span class="actor-name">Miyu Yagyu</span>
+                        <span class="char-name">Nozomi</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Ippei Oki.webp" alt="Oki">
+                        <span class="actor-name">Yusaku Mori</span>
+                        <span class="char-name">Ippei Oki</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Matsushita Enji.webp" alt="Matsushita">
+                        <span class="actor-name">Kai Inowaki</span>
+                        <span class="char-name">Enji Matsushita</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="citizens">
+                <div class="section-title">
+                    <h2>
+                        <svg width="50" height="50" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <radialGradient id="blueSphere" cx="40%" cy="30%" r="70%" fx="35%" fy="25%">
+                                    <stop offset="0%" style="stop-color:#5da9e9; stop-opacity:1" />
+                                    <stop offset="60%" style="stop-color:#1a5fb4; stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#0b213f; stop-opacity:1" />
+                                </radialGradient>
+
+                                <filter id="blueShadow" x="-50%" y="-50%" width="200%" height="200%">
+                                    <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#003366"
+                                        flood-opacity="0.6" />
+                                </filter>
+                            </defs>
+
+                            <circle cx="110" cy="110" r="80" fill="url(#blueSphere)" filter="url(#blueShadow)" />
+                        </svg>
+                        Citizens
+                    </h2>
+                </div>
+                <div class="char-grid">
+                    <div class="card">
+                        <img src="/assests/player/Kyuma.webp" alt="Ginji Kyuma">
+                        <span class="actor-name">Tomohisa Yamashita</span>
+                        <span class="char-name">Ginji Kyuma</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Mira kano.jpg" alt="Mira Kano">
+                        <span class="actor-name">Riisa Naka</span>
+                        <span class="char-name">Mira Kano</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Keiichi Kuzuryū.webp" alt="Kuzuryū">
+                        <span class="actor-name">Tsuyoshi Abe</span>
+                        <span class="char-name">Keiichi Kuzuryū</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Risa.jpg" alt="Risa">
+                        <span class="actor-name">Chihiro Yamamoto</span>
+                        <span class="char-name">Risa</span>
+                    </div>
+
+                    <div class="card">
+                        <img src="/assests/player/Banda.webp" alt="Banda">
+                        <span class="actor-name">Hayato Isomura</span>
+                        <span class="char-name">Sunato Banda</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Oki Yaba.webp" alt="Oki Yaba">
+                        <span class="actor-name">Katsuya Maiguma</span>
+                        <span class="char-name">Oki Yaba</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Takeru Danma.jpg" alt="Takeru">
+                        <span class="actor-name">Nobuaki Kaneko</span>
+                        <span class="char-name">Takeru Danma</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Last Boss.webp" alt=" Yanagi">
+                        <span class="actor-name">Shuntarō Yanagi</span>
+                        <span class="char-name">Last Boss</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dealers">
+                <div class="section-title">
+                    <h2>
+                        <svg width="50" height="50" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <radialGradient id="yellowSphere" cx="40%" cy="30%" r="70%" fx="35%" fy="25%">
+                                    <stop offset="0%" style="stop-color:#fff176; stop-opacity:1" />
+                                    <stop offset="60%" style="stop-color:#fbc02d; stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#9a6700; stop-opacity:1" />
+                                </radialGradient>
+
+                                <filter id="yellowShadow" x="-50%" y="-50%" width="200%" height="200%">
+                                    <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#b8860b"
+                                        flood-opacity="0.5" />
+                                </filter>
+                            </defs>
+
+                            <circle cx="100" cy="100" r="80" fill="url(#yellowSphere)" filter="url(#yellowShadow)" />
+                        </svg>
+                        Dealers & Others
+                    </h2>
+                </div>
+                <div class="char-grid">
+                    <div class="card">
+                        <img src="/assests/player/Momoka Inoue.webp" alt="Momoka">
+                        <span class="actor-name">Kina Yazaki</span>
+                        <span class="char-name">Momoka Inoue</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Asahi.webp" alt="Asahi">
+                        <span class="actor-name">Mizuki Yoshida</span>
+                        <span class="char-name">Asahi</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Watchman.jpg" alt="Watchman">
+                        <span class="actor-name">Ken Watanabe</span>
+                        <span class="char-name">Watchman</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Nobuaki Hida.webp" alt="Nobuaki">
+                        <span class="actor-name">Kotaro Daigo</span>
+                        <span class="char-name">Nobuaki Hida</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Urumi Akamaki.jpg" alt="Akamaki">
+                        <span class="actor-name">Aina Yamada</span>
+                        <span class="char-name">Urumi Akamaki</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Shion.jpg" alt="Shion">
+                        <span class="actor-name">Hyunri</span>
+                        <span class="char-name">Shion</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Uta Kisaragi.jpg" alt="Uta Kisaragi">
+                        <span class="actor-name">Alisa Urahama</span>
+                        <span class="char-name">Uta Kisaragi</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Hinako Daimon.webp" alt="Daimon">
+                        <span class="actor-name">Aimi Satsukawa</span>
+                        <span class="char-name">Hinako Daimon</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Hajime arisu.webp" alt="Hajime">
+                        <span class="actor-name">Kyotaro Tamura</span>
+                        <span class="char-name">Hajime Arisu</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Kazuya.jpg" alt="Kazuya">
+                        <span class="actor-name">Hiroyuki Ikeuchi</span>
+                        <span class="char-name">Kazuya</span>
+                    </div>
+                    <div class="card">
+                        <img src="/assests/player/Ikeno.webp" alt="Ikeno">
+                        <span class="actor-name">Motoki Ochiai</span>
+                        <span class="char-name">Ikeno</span>
+                    </div>
+
+                    <div class="card">
+                        <img src="/assests/player/Tetsu Shimazaki.jpg" alt="Tetsu">
+                        <span class="actor-name">Koji Ohkura</span>
+                        <span class="char-name">Tetsu Shimazaki</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <img src="/assests/aib.png" alt="">
+                </div>
+                <p class="footer-description">
+                    A tribute website dedicated to the thrilling Netflix series Alice in Borderland.
+                    This is a fan-made project celebrating the show's incredible storytelling.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="/home/index.html">Home</a></li>
+                    <li><a href="/game/index.html">Games</a></li>
+                    <li><a href="/character/index.html">Characters</a></li>
+                    <li><a href="/story/index.html">Story</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Seasons</h4>
+                <ul>
+                    <li><a href="/trailer/index.html">Season 1</a></li>
+                    <li><a href="/trailer/index.html">Season 2</a></li>
+                    <li><a href="/trailer/index.html">Season 3</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Game Types</h4>
+                <ul>
+                    <li><a href="/game/index.html">&hearts; Hearts - Psychology</a></li>
+                    <li><a href="/game/index.html">&spades; Spades - Strength</a></li>
+                    <li><a href="/game/index.html">&diams; Diamonds - Intelligence</a></li>
+                    <li><a href="/game/index.html">&clubs; Clubs - Teamwork</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Alice in Borderland Tribute. "Akanksha Yadav" made project. Not affiliated with Netflix or the
+                original creators.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
